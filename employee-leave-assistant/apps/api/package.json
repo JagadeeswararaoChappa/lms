@@ -1,0 +1,21 @@
+{
+  "name": "api",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env --watch src/index.ts",
+    "build": "tsc",
+    "start": "node --env-file-if-exists=.env dist/index.js",
+    "db:migrate": "node --env-file-if-exists=.env src/db/migrate.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "~7.0.2"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/client": "^2.5.0",
+    "mysql2": "^3.27.0",
+    "ollama": "^0.6.4"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "employee-leave-assistant",
+  "private": true,
+  "workspaces": [
+    "apps/api",
+    "apps/leave-mcp-server",
+    "apps/web"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev -w apps/api",
+    "dev:mcp": "npm run dev -w apps/leave-mcp-server",
+    "dev:web": "npm run dev -w apps/web",
+    "build": "npm run build --workspaces",
+    "db:migrate": "npm run db:migrate -w apps/api"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}
